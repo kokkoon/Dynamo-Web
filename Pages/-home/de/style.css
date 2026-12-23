@@ -1,0 +1,80 @@
+.html-page-content *,
+.html-page-content ::before,
+.html-page-content ::after {
+  box-sizing: border-box;
+  border-width: 0;
+  border-style: solid;
+  border-color: #e2e8f0;
+}
+.html-page-content button {
+  cursor: pointer;
+}
+
+.html-page-content section[id] {
+  scroll-margin-top: 88px;
+}
+
+.html-page-content h1,
+.html-page-content h2,
+.html-page-content h3,
+.html-page-content h4 {
+  color: inherit;
+}
+
+body {
+  background-color: #FAFAFA;
+  color: #0F172A;
+}
+.grid-pattern {
+  background-image: radial-gradient(#CBD5E1 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.dark-grid-pattern {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+@keyframes pulse-ring {
+  0% { transform: scale(0.95); opacity: 0.8; }
+  70% { transform: scale(1.2); opacity: 0; }
+  100% { transform: scale(1.2); opacity: 0; }
+}
+.animate-pulse-ring::before {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 9999px;
+  border: 2px solid #22C55E;
+  animation: pulse-ring 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+/* Custom scrollbar for demo widgets */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 999px;
+}
+
+@media (min-width: 640px) {
+  .html-page-content .sm\:block { display: block !important; }
+  .html-page-content .sm\:inline { display: inline !important; }
+  .html-page-content .sm\:inline-flex { display: inline-flex !important; }
+  .html-page-content .sm\:hidden { display: none !important; }
+}
+@media (min-width: 768px) {
+  .html-page-content .md\:inline-flex { display: inline-flex !important; }
+  .html-page-content .md\:hidden { display: none !important; }
+}
+@media (min-width: 1024px) {
+  .html-page-content .lg\:flex { display: flex !important; }
+  .html-page-content .lg\:inline-flex { display: inline-flex !important; }
+  .html-page-content .lg\:hidden { display: none !important; }
+}
+@media (min-width: 1280px) {
+  .html-page-content .xl\:flex { display: flex !important; }
+  .html-page-content .xl\:hidden { display: none !important; }
+}

@@ -1,0 +1,929 @@
+<!-- =====================================================================
+      TOP NAVIGATION BAR (DE - FIXED AUTO-HIDE + PRODUCTS ACCORDION)
+====================================================================== -->
+  <header
+    id="dalemao-header"
+    class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-transform duration-300 ease-out"
+  >
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20 gap-2">
+
+        <!-- Left: Brand Logo + Wordmark -->
+        <a href="/page/home/de" class="flex items-center gap-2.5 shrink-0 group">
+          <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-white shadow-sm border border-slate-200/80 flex items-center justify-center p-1 group-hover:scale-105 transition-transform">
+            <svg viewBox="0 0 100 100" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="catOrange" x1="15" y1="10" x2="75" y2="65" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FF8A00"/>
+                  <stop offset="100%" stop-color="#F95700"/>
+                </linearGradient>
+                <linearGradient id="catBlue" x1="15" y1="45" x2="85" y2="90" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#1D4ED8"/>
+                  <stop offset="100%" stop-color="#0F296D"/>
+                </linearGradient>
+              </defs>
+              <path d="M22 30L25 12L40 24Z" fill="url(#catOrange)" stroke="url(#catOrange)" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M74 30L71 12L56 24Z" fill="url(#catOrange)" stroke="url(#catOrange)" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M22 44V26H52C68 26 78 36 78 51C78 61 72 69 62 72C68 65 70 57 70 50C70 39 62 33 50 33H30V43C27 42 24 42 22 44Z" fill="url(#catOrange)"/>
+              <path d="M39 47C40.5 44.5 43.5 44.5 45 47" stroke="#1D4ED8" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M53 47C54.5 44.5 57.5 44.5 59 47" stroke="#1D4ED8" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M46.5 51.5H51.5L49 54L46.5 51.5Z" fill="#1D4ED8"/>
+              <path d="M44.5 55C46 57 48 56.5 49 54.5C50 56.5 52 57 53.5 55" stroke="#1D4ED8" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M21 82V51C21 47 25 45 28 48L48 66L65 50V61L48 77L29 60V82H21Z" fill="url(#catBlue)"/>
+              <path d="M35 82H55C73 82 85 70 85 52C85 49 82 47 79 47C76 47 75 49 75 52C75 65 67 74 54 74H35V82Z" fill="url(#catBlue)"/>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <div class="flex items-center gap-1.5">
+              <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-brand-navy">DALEMAO</span>
+              <span class="hidden lg:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold bg-brand-blueLight text-brand-blue border border-blue-200">
+                OPEN SOURCE
+              </span>
+            </div>
+            <span class="hidden sm:block text-[11px] text-slate-500 font-medium -mt-0.5">dalemao.com • Handel &amp; Gastronomie OS</span>
+          </div>
+        </a>
+
+        <!-- Center: Desktop Navigation Links (with Products Dropdown) -->
+        <nav class="hidden xl:flex items-center gap-6 text-sm font-medium text-slate-600">
+          <!-- Products Dropdown 
+          <div class="relative group">
+            <a href="/page/products/de" class="inline-flex items-center gap-1 py-2 hover:text-brand-orange transition-colors font-semibold text-brand-navy">
+              <span>Produkte</span>
+              <svg class="w-3.5 h-3.5 text-slate-400 group-hover:text-brand-orange transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </a>
+            <div class="hidden group-hover:block absolute left-0 top-full pt-1 w-64 z-50">
+              <div class="rounded-2xl bg-white shadow-xl border border-slate-200/90 py-2 text-xs font-semibold text-slate-700">
+                <a href="/page/products/de" class="block px-4 py-2.5 hover:bg-orange-50 hover:text-brand-orange">Alle Produkte im Überblick</a>
+                <a href="/page/products/de#kiosk" class="block px-4 py-2.5 hover:bg-orange-50 hover:text-brand-orange">Selbstbedienungs-Kioske</a>
+                <a href="/page/products/de#pos" class="block px-4 py-2.5 hover:bg-orange-50 hover:text-brand-orange">Doppelbildschirm- &amp; Tablet-POS</a>
+                <a href="/page/products/de#kds" class="block px-4 py-2.5 hover:bg-orange-50 hover:text-brand-orange">Küchenmonitor (KDS) &amp; Signage</a>
+                <a href="/page/products/de#peripherals" class="block px-4 py-2.5 hover:bg-orange-50 hover:text-brand-orange">Bondrucker, Scanner &amp; Zubehör</a>
+              </div>
+            </div>
+          </div> -->
+
+          <a href="/page/home/de#suite" class="hover:text-brand-orange transition-colors">5-in-1 Suite</a>
+          <a href="/page/home/de#scale" class="hover:text-brand-orange transition-colors">KI &amp; Filialzentrale</a>
+          <a href="/page/home/de#byoh" class="hover:text-brand-orange transition-colors">BYOH</a>
+          <a href="/page/home/de#calculator" class="hover:text-brand-orange transition-colors">Ersparnisrechner</a>
+          <a href="/page/products/en" class="hover:text-brand-orange transition-colors">Produkte</a>
+        </nav>
+
+        <!-- Right Controls -->
+        <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+
+          <!-- UNIFIED LANGUAGE DROPDOWN (MOBILE & DESKTOP) -->
+          <div class="relative">
+            <button
+              type="button"
+              onclick="toggleLangDropdown()"
+              id="lang-dropdown-btn"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 sm:py-2 rounded-xl bg-slate-100 hover:bg-slate-200/80 border border-slate-200 text-xs font-bold text-brand-navy transition-colors"
+              aria-label="Select Language"
+            >
+              <span>🌐</span>
+              <span id="current-lang-label">EN</span>
+              <svg class="w-3.5 h-3.5 text-slate-500" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+
+            <div id="lang-dropdown-menu" class="hidden absolute right-0 mt-2 w-40 rounded-2xl bg-white shadow-xl border border-slate-200 py-1.5 z-50 text-xs font-semibold">
+              <button type="button" onclick="setLang('en')" id="lang-opt-en" class="w-full flex items-center justify-between px-3.5 py-2 hover:bg-slate-50 text-slate-700 transition-colors">
+                <span>English</span><span class="font-mono text-[10px] text-slate-400">EN</span>
+              </button>
+              <button type="button" onclick="setLang('zh')" id="lang-opt-zh" class="w-full flex items-center justify-between px-3.5 py-2 hover:bg-slate-50 text-slate-700 transition-colors">
+                <span>简体中文</span><span class="font-mono text-[10px] text-slate-400">ZH</span>
+              </button>
+              <button type="button" onclick="setLang('id')" id="lang-opt-id" class="w-full flex items-center justify-between px-3.5 py-2 hover:bg-slate-50 text-slate-700 transition-colors">
+                <span>Indonesia</span><span class="font-mono text-[10px] text-slate-400">ID</span>
+              </button>
+              <button type="button" onclick="setLang('de')" id="lang-opt-de" class="w-full flex items-center justify-between px-3.5 py-2 hover:bg-slate-50 text-slate-700 transition-colors">
+                <span>Deutsch</span><span class="font-mono text-[10px] text-slate-400">DE</span>
+              </button>
+              <button type="button" onclick="setLang('ja')" id="lang-opt-ja" class="w-full flex items-center justify-between px-3.5 py-2 hover:bg-slate-50 text-slate-700 transition-colors">
+                <span>日本語</span><span class="font-mono text-[10px] text-slate-400">JA</span>
+              </button>
+              <button type="button" onclick="setLang('th')" id="lang-opt-th" class="w-full flex items-center justify-between px-3.5 py-2 hover:bg-slate-50 text-slate-700 transition-colors">
+                <span>ไทย</span><span class="font-mono text-[10px] text-slate-400">TH</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Secondary Download Trigger (Desktop) -->
+          <button onclick="openDownloadModal('apk')" class="hidden lg:inline-flex px-3.5 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-brand-navy text-xs font-semibold whitespace-nowrap transition-all">
+            APK laden
+          </button>
+
+          <!-- Primary Business Sign-Up CTA -->
+          <a href="https://www.dalemao.com/web/page/public/sign-up" class="px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white text-xs sm:text-sm font-semibold whitespace-nowrap shadow-glow-orange transition-all active:scale-95">
+            <span class="sm:hidden">Starten</span>
+            <span class="hidden sm:inline">Kostenlos registrieren</span>
+          </a>
+
+          <!-- Mobile Drawer Menu Toggle (< 1280px) -->
+          <button
+            type="button"
+            onclick="toggleMobileMenu()"
+            class="xl:hidden inline-flex items-center justify-center w-9 h-9 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-brand-navy"
+            aria-label="Navigationsmenü öffnen"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Collapsible Mobile Drawer Menu -->
+    <div id="mobile-nav-drawer" class="hidden xl:hidden bg-white border-t border-slate-200/80 px-4 pt-3 pb-5 space-y-1.5 shadow-xl max-h-[82vh] overflow-y-auto">
+      <a href="/page/home/de" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Startseite</a>
+
+      <!-- Expandable Products Accordion 
+      <div class="rounded-xl bg-slate-50/70 border border-slate-100">
+        <button
+          type="button"
+          onclick="toggleMobileProductsSubmenu()"
+          class="w-full flex items-center justify-between px-3 py-2.5 text-sm font-bold text-brand-navy"
+        >
+          <span>Produkte</span>
+          <svg id="mobile-products-chevron" class="w-4 h-4 text-slate-500 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div id="mobile-products-submenu" class="hidden pl-4 pr-2 pb-2.5 space-y-1 text-xs font-medium text-slate-600 border-t border-slate-200/60 pt-2">
+          <a href="/page/products/de" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg hover:bg-white hover:text-brand-orange font-semibold text-brand-orange">Übersicht (Alle Hardware &amp; Software)</a>
+          <a href="/page/products/de#kiosk" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg hover:bg-white hover:text-brand-orange">Selbstbedienungs-Kioske</a>
+          <a href="/page/products/de#pos" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg hover:bg-white hover:text-brand-orange">Kassensysteme &amp; Doppelbildschirm-POS</a>
+          <a href="/page/products/de#kds" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg hover:bg-white hover:text-brand-orange">Küchenmonitor (KDS) &amp; Digital Signage</a>
+          <a href="/page/products/de#peripherals" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg hover:bg-white hover:text-brand-orange">Thermodrucker &amp; Kassen-Peripherie</a>
+        </div>
+      </div> -->
+
+      <a href="/page/home/de#suite" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">5-in-1 Software-Suite</a>
+      <a href="/page/home/de#scale" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">KI-Assistent &amp; Filialzentrale</a>
+      <a href="/page/home/de#byoh" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Eigene Hardware nutzen (BYOH)</a>
+      <a href="/page/home/de#calculator" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">3-Jahres-Ersparnisrechner</a>
+      <a href="/page/products/en" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Produkte</a>
+
+      <div class="pt-2.5 border-t border-slate-100 flex items-center gap-2">
+        <button onclick="toggleMobileMenu(); openDownloadModal('apk');" class="flex-1 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-brand-navy text-xs font-bold">
+          📱 Android APK / Docker Self-Hosting
+        </button>
+      </div>
+    </div>
+  </header>
+  <!-- Header Spacer -->
+  <div class="h-16 md:h-20"></div>
+
+  <!-- =====================================================================
+       HERO SECTION + LIVE 4-SCREEN ORDER SYNC SANDBOX (DE)
+  ====================================================================== -->
+  <section class="relative overflow-hidden pt-10 pb-20 lg:pt-16 lg:pb-28 grid-pattern">
+    <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[780px] h-[360px] bg-gradient-to-r from-orange-200/40 via-amber-100/30 to-blue-200/40 blur-3xl rounded-full"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-4xl mx-auto">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-orange-200 shadow-sm mb-6">
+          <span class="relative flex h-2.5 w-2.5 animate-pulse-ring">
+            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+          </span>
+          <span class="text-xs sm:text-sm font-semibold text-slate-700">
+            100 % Freeware &amp; Open-Source • <span class="text-brand-orange">0 € Software-Lizenzgebühren</span>
+          </span>
+        </div>
+
+        <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight text-brand-navy leading-[1.12]">
+          Steuern Sie Ihren gesamten Betrieb auf jedem Bildschirm. <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-amber-500">Dauerhaft kostenlos.</span>
+        </h1>
+
+        <p class="mt-6 text-base sm:text-lg lg:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
+          Starten Sie <strong>Kassensystem (POS), SB-Bestellterminals, QR-Tischbestellung, Küchenmonitor (KDS) und Digital Signage</strong> in wenigen Minuten. Nutzen Sie Ihre eigene Android-Hardware – und skalieren Sie nahtlos mit KI-Menüassistent und zentraler Filialverwaltung.
+        </p>
+
+        <!-- Primary & Secondary Hero Buttons -->
+        <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="https://www.dalemao.com/web/page/public/sign-up" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-brand-orange hover:bg-brand-orangeHover text-white font-semibold text-base shadow-glow-orange flex items-center justify-center gap-2.5 transition-all hover:-translate-y-0.5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            <span>Kostenloses Geschäftskonto erstellen</span>
+          </a>
+
+          <button onclick="openDownloadModal('apk')" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-white hover:bg-slate-50 text-brand-navy font-semibold text-base border border-slate-200 shadow-sm flex items-center justify-center gap-2.5 transition-all">
+            <svg class="w-5 h-5 text-slate-600" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            <span>APK herunterladen / Self-Hosting</span>
+          </button>
+        </div>
+
+        <!-- Micro-Trust Highlights -->
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-500 font-medium">
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Automatische Mandanten-Bereitstellung nach Verifizierung</span>
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Offline-fähig im lokalen WLAN (LAN)</span>
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> EC-Karte, Kreditkarte, Apple Pay, Google Pay &amp; QR</span>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE 4-SCREEN LIVE SYNC SANDBOX (DE) -->
+      <div id="live-sandbox" class="mt-14 bg-white rounded-3xl border border-slate-200/90 shadow-soft p-4 sm:p-6 lg:p-8">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 mb-6 border-b border-slate-100">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-md bg-orange-100 text-brand-orange font-mono text-xs font-semibold">LIVE PRODUKT-SIMULATOR</span>
+              <span class="text-xs font-mono text-emerald-600 font-semibold flex items-center gap-1">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span> Tokachi Yakiniku • Pasir Ris Mall
+              </span>
+            </div>
+            <h2 class="font-display font-bold text-lg sm:text-xl text-brand-navy mt-1">
+              Tippen Sie auf „Wählen &gt;“ am Kiosk, um Kasse, gelbe KDS-Bons &amp; Abhol-TV live zu synchronisieren
+            </h2>
+          </div>
+
+          <div class="flex items-center gap-2.5">
+            <button onclick="quickDemoOrder()" class="px-4 py-2 rounded-xl bg-brand-navy hover:bg-slate-800 text-white text-xs font-semibold flex items-center gap-1.5 transition-all active:scale-95">
+              <span>⚡ Stoßzeit-Bestellung simulieren</span>
+            </button>
+            <button onclick="resetSandbox()" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-semibold transition-all">
+              Zurücksetzen
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5">
+          <!-- COLUMN 1: KIOSK / MOBILE ORDERING -->
+          <div class="flex flex-col">
+            <div class="flex items-center justify-between px-3.5 py-2 mb-2.5 rounded-xl bg-orange-50 border border-brand-orange/30">
+              <span class="font-display font-bold text-xs uppercase tracking-wider text-brand-orange flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brand-orange"></span> 1. SB-Kiosk / Mobil-Order
+              </span>
+              <span class="font-mono text-[10px] font-semibold text-orange-700/80">Selbstbedienung</span>
+            </div>
+
+            <div class="flex-1 rounded-2xl border-2 border-[#0F294A]/25 bg-white shadow-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="px-3.5 py-2.5 border-b border-slate-100 flex items-center justify-between bg-white">
+                  <div class="flex items-center gap-1.5">
+                    <span class="text-[#0F294A] font-bold text-xs">🍴 Tokachi Yakiniku</span>
+                    <span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 font-medium">Pasir Ris Mall</span>
+                  </div>
+                  <span class="text-[10px] font-mono text-slate-400">k01</span>
+                </div>
+
+                <div class="px-3 py-2 bg-slate-50/70 border-b border-slate-100 flex items-center gap-1.5 overflow-x-auto text-[10px] font-semibold">
+                  <span class="px-2.5 py-1 rounded-md bg-[#0F294A] text-white shrink-0">Hauptgerichte</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white border border-slate-200 text-slate-600 shrink-0">Getränke</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white border border-slate-200 text-slate-600 shrink-0">Menüs</span>
+                </div>
+
+                <div class="p-3 space-y-2.5">
+                  <div class="p-2.5 rounded-xl border border-slate-200/90 bg-white flex items-center justify-between gap-2 hover:border-[#0F294A]/40 transition-all">
+                    <div>
+                      <div class="text-xs font-bold text-slate-800">🌮 Baja Shrimp Tacos</div>
+                      <div class="text-[10px] text-slate-400">Hauptgericht • Knusprige Garnelen</div>
+                      <div class="font-mono font-bold text-xs text-slate-800 mt-1">€14,75</div>
+                    </div>
+                    <button onclick="addOrderItem('Baja Shrimp Tacos', 14.75)" class="px-3 py-1.5 rounded-lg bg-[#0F294A] hover:bg-blue-900 text-white text-[11px] font-semibold shrink-0 transition-colors">
+                      Wählen &gt;
+                    </button>
+                  </div>
+
+                  <div class="p-2.5 rounded-xl border border-slate-200/90 bg-white flex items-center justify-between gap-2 hover:border-[#0F294A]/40 transition-all">
+                    <div>
+                      <div class="text-xs font-bold text-slate-800">🥩 Pancetta Grilled</div>
+                      <div class="text-[10px] text-slate-400">Hauptgericht • Pommes &amp; Salat</div>
+                      <div class="font-mono font-bold text-xs text-slate-800 mt-1">€18,90</div>
+                    </div>
+                    <button onclick="addOrderItem('Pancetta Grilled', 18.90)" class="px-3 py-1.5 rounded-lg bg-[#0F294A] hover:bg-blue-900 text-white text-[11px] font-semibold shrink-0 transition-colors">
+                      Wählen &gt;
+                    </button>
+                  </div>
+
+                  <div class="p-2.5 rounded-xl border border-slate-200/90 bg-white flex items-center justify-between gap-2 hover:border-[#0F294A]/40 transition-all">
+                    <div>
+                      <div class="text-xs font-bold text-slate-800">🍵 Ayataka Grüntee</div>
+                      <div class="text-[10px] text-slate-400">Getränk • Gekühlt</div>
+                      <div class="font-mono font-bold text-xs text-slate-800 mt-1">€3,50</div>
+                    </div>
+                    <button onclick="addOrderItem('Ayataka Green Tea', 3.50)" class="px-3 py-1.5 rounded-lg bg-[#0F294A] hover:bg-blue-900 text-white text-[11px] font-semibold shrink-0 transition-colors">
+                      Wählen &gt;
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-2.5 bg-slate-50 border-t border-slate-100">
+                <div class="rounded-full bg-[#0F294A] text-white px-3 py-2 flex items-center justify-between shadow-md">
+                  <div class="flex items-center gap-2">
+                    <span id="cart-count" class="w-5 h-5 rounded-full bg-white text-[#0F294A] font-mono font-extrabold text-[11px] flex items-center justify-center">0</span>
+                    <div>
+                      <div class="text-[9px] text-blue-200 leading-none">Gesamtbetrag</div>
+                      <div id="cart-total" class="font-mono font-bold text-xs leading-tight">$0.00</div>
+                    </div>
+                  </div>
+                  <button onclick="submitKioskOrder()" id="send-order-btn" class="px-3 py-1 rounded-full bg-white hover:bg-orange-50 text-[#0F294A] font-bold text-[11px] transition-all disabled:opacity-40" disabled>
+                    Bezahlen 🛒
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- COLUMN 2: POS / ePOS -->
+          <div class="flex flex-col">
+            <div class="flex items-center justify-between px-3.5 py-2 mb-2.5 rounded-xl bg-blue-50 border border-blue-200">
+              <span class="font-display font-bold text-xs uppercase tracking-wider text-brand-blue flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brand-blue"></span> 2. Kasse POS / ePOS
+              </span>
+              <span class="font-mono text-[10px] font-semibold text-blue-700/80">Kassierer</span>
+            </div>
+
+            <div class="flex-1 rounded-2xl border border-slate-200 bg-white shadow-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="px-3 py-2.5 bg-[#0F294A] text-white flex items-center justify-between text-[11px]">
+                  <div class="flex items-center gap-1.5">
+                    <span class="px-2 py-0.5 rounded bg-blue-600 font-semibold">🍴 Menü</span>
+                    <span class="px-2 py-0.5 rounded bg-white/10 font-semibold">Bons <span id="pos-order-badge" class="ml-0.5 px-1 rounded-full bg-amber-400 text-slate-950 font-mono text-[10px]">2</span></span>
+                  </div>
+                  <span class="font-mono text-[10px] text-emerald-300">pos1 • T-01</span>
+                </div>
+
+                <div class="p-3">
+                  <div class="flex items-center justify-between text-xs pb-2 border-b border-slate-100">
+                    <span class="font-bold text-slate-700">🛒 Live-Kassenumsatz</span>
+                    <span class="font-mono font-bold text-[#0F294A]" id="pos-revenue">$1,428.50</span>
+                  </div>
+
+                  <div class="mt-2 space-y-1.5 max-h-40 overflow-y-auto" id="pos-feed">
+                    <div class="flex items-center justify-between text-[11px] p-2 rounded-lg bg-slate-50 border border-slate-100">
+                      <div>
+                        <span class="font-mono font-bold text-slate-800">OR2600-226</span>
+                        <span class="text-slate-500 block text-[10px]">Kiosk k01 • Küche</span>
+                      </div>
+                      <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-700 font-mono text-[10px] font-bold">Bezahlt $18.25</span>
+                    </div>
+                    <div class="flex items-center justify-between text-[11px] p-2 rounded-lg bg-slate-50 border border-slate-100">
+                      <div>
+                        <span class="font-mono font-bold text-slate-800">OR2600-225</span>
+                        <span class="text-slate-500 block text-[10px]">Tisch T-01 • Serviert</span>
+                      </div>
+                      <span class="px-2 py-0.5 rounded bg-slate-200 text-slate-700 font-mono text-[10px] font-bold">$24.50</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-3 bg-slate-50 border-t border-slate-200 text-[11px] space-y-1">
+                <div class="flex justify-between text-slate-500">
+                  <span>MwSt. (7% / 19%)</span>
+                  <span class="font-mono">Automatisch</span>
+                </div>
+                <div class="flex items-center justify-between pt-1 border-t border-slate-200/80">
+                  <span class="font-bold text-slate-800">Status</span>
+                  <span class="px-2 py-0.5 rounded bg-emerald-600 text-white font-semibold text-[10px]">✓ Bondrucker &amp; EC-Terminal</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- COLUMN 3: KITCHEN DISPLAY SYSTEM (KDS) -->
+          <div class="flex flex-col">
+            <div class="flex items-center justify-between px-3.5 py-2 mb-2.5 rounded-xl bg-amber-50 border border-amber-200">
+              <span class="font-display font-bold text-xs uppercase tracking-wider text-amber-800 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-amber-500"></span> 3. Küchenmonitor KDS
+              </span>
+              <span class="font-mono text-[10px] font-semibold text-amber-700">Küche</span>
+            </div>
+
+            <div class="flex-1 rounded-2xl border border-slate-800 bg-[#141517] text-white overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="px-3 py-2.5 bg-[#1E2024] border-b border-slate-800 flex items-center justify-between">
+                  <div class="flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                    <span class="font-mono font-bold text-[10px] text-emerald-400 tracking-tight">KDS STATION: KITCHEN</span>
+                  </div>
+                  <span class="px-1.5 py-0.5 rounded bg-slate-800 text-[9px] font-mono text-slate-300">🖨️ AUTO-DRUCK</span>
+                </div>
+
+                <div class="p-3">
+                  <div class="text-[10px] font-mono uppercase tracking-wider text-emerald-400 mb-2 flex items-center gap-1.5">
+                    <span class="w-1 h-3 bg-emerald-400 rounded-full"></span> Aktive Zubereitung
+                  </div>
+
+                  <div id="kds-tickets" class="space-y-2.5 max-h-56 overflow-y-auto pr-0.5">
+                    <div id="ticket-226" class="rounded-xl bg-[#FEF9C3] text-slate-900 p-2.5 shadow-md border border-amber-300">
+                      <div class="flex items-center justify-between pb-1.5 border-b border-amber-300/70">
+                        <span class="font-mono font-extrabold text-[11px] text-slate-900">OR2600-226</span>
+                        <span class="px-1.5 py-0.5 rounded bg-blue-100 text-blue-700 font-bold text-[10px]">Neu</span>
+                      </div>
+                      <ul class="mt-1.5 text-xs font-bold text-slate-900 space-y-0.5">
+                        <li>• Baja Shrimp Tacos</li>
+                        <li>• Ayataka Green Tea</li>
+                      </ul>
+                      <div class="mt-2 pt-1.5 border-t border-amber-300/60 flex items-center justify-between gap-1.5">
+                        <span class="font-mono text-[10px] text-slate-600">10:09 Uhr</span>
+                        <div class="flex items-center gap-1">
+                          <span class="px-1.5 py-1 rounded bg-amber-500 text-white font-bold text-[9px]">▶ IN ARBEIT</span>
+                          <button onclick="bumpTicket('226')" class="px-2 py-1 rounded bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-[9px] transition-colors">
+                            ✓ FERTIG
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-3 py-2.5 bg-[#1E2024] border-t border-slate-800 flex items-center justify-between text-[10px] text-slate-400">
+                <span>Pasir Ris Mall • Küche</span>
+                <span class="font-mono text-emerald-400">✓ FERTIG tippen zum Aufrufen</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- COLUMN 4: QUEUE SIGNAGE -->
+          <div class="flex flex-col">
+            <div class="flex items-center justify-between px-3.5 py-2 mb-2.5 rounded-xl bg-sky-50 border border-sky-200">
+              <span class="font-display font-bold text-xs uppercase tracking-wider text-sky-800 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-sky-500"></span> 4. Abhol- &amp; Werbe-TV
+              </span>
+              <span class="font-mono text-[10px] font-semibold text-sky-700">Kunden-TV</span>
+            </div>
+
+            <div class="flex-1 rounded-2xl border border-slate-200 bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 text-white p-4 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-bold uppercase tracking-wider text-sky-400 flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-sky-400"></span> Live-Abholanzeige
+                  </span>
+                  <span class="text-[11px] font-mono text-slate-400">HDMI / Android TV</span>
+                </div>
+
+                <div class="grid grid-cols-2 gap-2.5">
+                  <div class="rounded-xl bg-white/10 p-2.5">
+                    <div class="text-[10px] font-mono uppercase text-amber-300 mb-1.5">In Zubereitung</div>
+                    <div id="queue-preparing" class="font-mono font-bold text-sm text-white space-y-1">
+                      <div id="prep-226">#226</div>
+                    </div>
+                  </div>
+                  <div class="rounded-xl bg-emerald-500/20 border border-emerald-400/30 p-2.5">
+                    <div class="text-[10px] font-mono uppercase text-emerald-300 mb-1.5">Abholbereit</div>
+                    <div id="queue-ready" class="font-mono font-bold text-base text-emerald-400 space-y-1">
+                      <div>#225</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-3 rounded-xl bg-gradient-to-r from-brand-orange to-amber-500 p-2.5 text-white flex items-center justify-between">
+                  <div>
+                    <div class="text-[10px] font-mono uppercase opacity-90">Mittags-Angebot</div>
+                    <div class="text-xs font-bold">Gratis Gyoza zu 2 Menüs</div>
+                  </div>
+                  <span class="text-lg">🥟</span>
+                </div>
+              </div>
+
+              <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-300">
+                <span>4K Menütafel &amp; Aufruf-Split</span>
+                <span class="font-mono text-sky-300">Auto-Sync</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       ZERO LOCK-IN VALUE BAR (DE)
+  ====================================================================== -->
+  <section id="byoh" class="py-16 bg-white border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-orange/50 transition-all">
+          <div class="w-11 h-11 rounded-xl bg-orange-100 text-brand-orange flex items-center justify-center font-display font-extrabold text-lg mb-4">
+            0 €
+          </div>
+          <h3 class="font-display font-bold text-lg text-brand-navy">Keine Lizenzgebühren</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Kassensystem, SB-Kiosk, QR-Bestellung, KDS und Digital Signage sind Freeware – ohne monatliche Gebühren pro Terminal.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-blue/50 transition-all">
+          <div class="w-11 h-11 rounded-xl bg-blue-100 text-brand-blue flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-brand-navy">Eigene Hardware nutzen</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Installieren Sie Dalemao auf vorhandenen Android-Tablets, Sunmi/iMin-Kassen, Windows-Touchscreens oder Android-TVs. Kein Hardware-Zwang.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-orange/50 transition-all">
+          <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-brand-navy">Open-Source-Kern</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Quellcode einsehen, Bon-Layouts und Abläufe anpassen, lokal per Docker selbst hosten oder über die Dalemao Cloud verbinden.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-blue/50 transition-all">
+          <div class="w-11 h-11 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-brand-navy">Offline-First Geschwindigkeit</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Internetausfall im Laden? Bestellungen werden im lokalen WLAN weiterhin unterbrechungsfrei zwischen Kasse, KDS und Bondruckern synchronisiert.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5-IN-1 UNIFIED SUITE (DE)
+  ====================================================================== -->
+  <section id="suite" class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto">
+        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-brand-orange">EINE EINHEITLICHE APK &amp; WEB-ENGINE</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy mt-2">
+          Alles für Ihren Betrieb – in einem kostenlosen System
+        </h2>
+        <p class="mt-3 text-slate-600 text-base sm:text-lg">
+          Wechseln Sie die Bildschirmrolle mit einem Fingertipp. Vom kleinen Imbiss mit einem Smartphone bis zum Restaurant mit 20 Bildschirmen.
+        </p>
+      </div>
+
+      <div class="mt-10 flex flex-wrap justify-center gap-2 sm:gap-3" id="suite-tabs">
+        <button onclick="selectSuiteTab('kiosk')" id="tab-kiosk" class="suite-tab px-4 py-2.5 rounded-xl text-sm font-semibold bg-brand-navy text-white shadow-sm transition-all">
+          🖥️ SB-Bestellterminal
+        </button>
+        <button onclick="selectSuiteTab('pos')" id="tab-pos" class="suite-tab px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-slate-300 transition-all">
+          💳 Kasse &amp; Mobile POS
+        </button>
+        <button onclick="selectSuiteTab('qr')" id="tab-qr" class="suite-tab px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-slate-300 transition-all">
+          📱 QR-Tischbestellung
+        </button>
+        <button onclick="selectSuiteTab('kds')" id="tab-kds" class="suite-tab px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-slate-300 transition-all">
+          👨‍🍳 Küchenmonitor (KDS)
+        </button>
+        <button onclick="selectSuiteTab('signage')" id="tab-signage" class="suite-tab px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-slate-300 transition-all">
+          📺 Digital Signage
+        </button>
+      </div>
+
+      <div class="mt-8 bg-white rounded-3xl border border-slate-200/90 shadow-soft p-6 sm:p-10">
+        <div id="suite-content" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       GROWTH & SCALE LAYER: AI MENU ASSISTANT + MULTI-BRANCH HQ (DE)
+  ====================================================================== -->
+  <section id="scale" class="py-20 lg:py-28 bg-brand-navy text-white dark-grid-pattern relative overflow-hidden">
+    <div class="pointer-events-none absolute top-0 right-0 w-[500px] h-[500px] bg-brand-orange/15 blur-3xl rounded-full"></div>
+    <div class="pointer-events-none absolute bottom-0 left-0 w-[500px] h-[500px] bg-blue-600/20 blur-3xl rounded-full"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 font-mono text-xs text-amber-300">
+          WACHSEN OHNE SYSTEMWECHSEL
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl mt-4 leading-tight">
+          Kostenlos an einem Standort starten. Mit KI &amp; Filialsteuerung skalieren.
+        </h2>
+        <p class="mt-4 text-slate-300 text-base sm:text-lg leading-relaxed">
+          Ihre Basisfunktionen im Laden bleiben dauerhaft kostenlos. Wenn Sie bereit sind für automatisiertes Upselling oder die zentrale Steuerung mehrerer Filialen, aktivieren Sie Dalemaos Erweiterungsmodule mit einem Klick.
+        </p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- CARD A -->
+        <div class="rounded-3xl bg-slate-900/90 border border-slate-700/80 p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-lg bg-brand-orange/20 text-brand-orange font-mono text-xs font-semibold">KI-MENÜASSISTENT</span>
+              <span class="text-xs text-slate-400">Mehrsprachig DE / EN / 中文 / ID</span>
+            </div>
+            <h3 class="font-display font-bold text-2xl mt-4">Smarter Berater für höhere Durchschnittsbons</h3>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+              Gäste stellen Fragen direkt am QR-Menü oder Kiosk – unsere KI prüft Live-Bestände, Allergene sowie Ernährungsfilter (Halal, vegan, nussfrei) und empfiehlt passende Menüs.
+            </p>
+
+            <div class="mt-6 rounded-2xl bg-slate-950 border border-slate-800 p-4 space-y-3">
+              <div class="flex items-start gap-2.5">
+                <span class="w-7 h-7 rounded-full bg-slate-800 flex items-center justify-center text-xs shrink-0">👤</span>
+                <div class="rounded-2xl rounded-tl-none bg-slate-800 px-3.5 py-2 text-xs text-slate-200" id="ai-user-prompt">
+                  „Gibt es ein nicht-scharfes Menü für 2 Personen unter 25 €?“
+                </div>
+              </div>
+
+              <div class="flex items-start gap-2.5">
+                <span class="w-7 h-7 rounded-full bg-brand-orange flex items-center justify-center text-xs font-bold shrink-0">🐱</span>
+                <div class="rounded-2xl rounded-tl-none bg-blue-950/70 border border-blue-800/60 px-3.5 py-2.5 text-xs text-slate-100 leading-relaxed" id="ai-bot-reply">
+                  Probieren Sie unser <strong>Duo Karubi &amp; Teriyaki Chicken Menü (21,80 €)</strong> – 100 % mild, inklusive 2 Miso-Suppen &amp; heute gratis Gyoza! Soll ich es für Tisch #08 hinzufügen?
+                </div>
+              </div>
+
+              <div class="pt-2 flex flex-wrap gap-2">
+                <button onclick="triggerAiDemo('halal')" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-[11px] text-slate-300 transition-colors">
+                  „Ist die Brühe Halal &amp; nussfrei?“
+                </button>
+                <button onclick="triggerAiDemo('owner')" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-[11px] text-amber-300 transition-colors">
+                  Inhaber-Modus: „Langsamdreher zeigen“
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
+            <span>+18 % höherer Durchschnittsbon</span>
+            <span class="font-mono text-brand-orange">Automatische Menü-Übersetzung</span>
+          </div>
+        </div>
+
+        <!-- CARD B: ACTUAL COMMAND CENTER UI (DE) -->
+        <div class="rounded-3xl bg-slate-900/90 border border-slate-700/80 p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-lg bg-blue-500/20 text-sky-400 font-mono text-xs font-semibold">ZENTRALES FILIAL-PORTAL</span>
+              <span class="text-xs text-emerald-400 font-mono flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span> Live-Feed • 4 Filialen
+              </span>
+            </div>
+            <h3 class="font-display font-bold text-2xl mt-4">Filialübergreifende Echtzeit-Analysen &amp; SLA-Kontrolle</h3>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+              Überwachen Sie Gesamtumsätze, Küchen-Durchlaufzeiten und Warengruppen-Anteile über alle Standorte hinweg – oder wechseln Sie per Klick in eine einzelne Filiale.
+            </p>
+
+            <div class="mt-6 rounded-2xl bg-[#F8FAFC] text-slate-900 border border-slate-700 overflow-hidden shadow-xl">
+              <div class="px-3.5 py-2.5 bg-[#0F172A] text-white flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <span class="px-1.5 py-0.5 rounded bg-amber-400 text-slate-950 font-mono font-extrabold text-[10px]">DALEMAO</span>
+                  <span class="font-semibold text-xs">Tokachi Yakiniku Command Center</span>
+                </div>
+                <button onclick="pushMenuUpdate()" id="push-menu-btn" class="px-2.5 py-1 rounded-md bg-brand-blue hover:bg-blue-600 text-white text-[11px] font-semibold transition-all">
+                  🚀 1-Klick Menü-Sync
+                </button>
+              </div>
+
+              <div class="p-3.5 space-y-3">
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                  <div class="p-2 rounded-lg bg-white border border-slate-200 border-t-2 border-t-blue-600">
+                    <div class="text-[9px] font-bold text-slate-400 uppercase">Bestellungen</div>
+                    <div class="font-mono font-extrabold text-sm text-slate-900 mt-0.5">224</div>
+                  </div>
+                  <div class="p-2 rounded-lg bg-white border border-slate-200 border-t-2 border-t-emerald-500">
+                    <div class="text-[9px] font-bold text-slate-400 uppercase">Gesamtumsatz</div>
+                    <div class="font-mono font-extrabold text-sm text-slate-900 mt-0.5">€7.406</div>
+                  </div>
+                  <div class="p-2 rounded-lg bg-white border border-slate-200 border-t-2 border-t-amber-500">
+                    <div class="text-[9px] font-bold text-slate-400 uppercase">Ø Warenkorb</div>
+                    <div class="font-mono font-extrabold text-sm text-slate-900 mt-0.5">€33,06</div>
+                  </div>
+                  <div class="p-2 rounded-lg bg-white border border-slate-200 border-t-2 border-t-indigo-500">
+                    <div class="text-[9px] font-bold text-slate-400 uppercase">Aktive Kioske</div>
+                    <div class="font-mono font-extrabold text-sm text-slate-900 mt-0.5">16</div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-12 gap-2.5 text-xs">
+                  <div class="sm:col-span-5 bg-white rounded-xl border border-slate-200 p-2.5 space-y-2">
+                    <div class="text-[10px] font-bold uppercase text-slate-400">Standorte (4)</div>
+                    <div class="p-1.5 rounded-lg bg-blue-50/80 border border-blue-200 flex items-center justify-between">
+                      <div>
+                        <div class="font-bold text-[11px] text-slate-800">Alle Filialen</div>
+                        <div class="text-[9px] text-slate-500">224 Bestellungen</div>
+                      </div>
+                      <span class="font-mono font-bold text-[11px] text-emerald-700">€7.406</span>
+                    </div>
+                    <div class="p-1.5 rounded-lg bg-slate-50 flex items-center justify-between">
+                      <div>
+                        <div class="font-bold text-[11px] text-slate-800">Pasir Ris Mall <span class="text-[9px] text-blue-600 font-mono">B01</span></div>
+                        <div class="text-[9px] text-slate-500">212 Bestellungen</div>
+                      </div>
+                      <span class="font-mono font-bold text-[11px] text-emerald-700">€4.729</span>
+                    </div>
+                    <div class="p-1.5 rounded-lg bg-slate-50 flex items-center justify-between">
+                      <div>
+                        <div class="font-bold text-[11px] text-slate-800">Branch KKDEMO</div>
+                        <div class="text-[9px] text-slate-500">3 Terminals / Kioske</div>
+                      </div>
+                      <span class="font-mono font-bold text-[11px] text-emerald-700">€2.370</span>
+                    </div>
+                  </div>
+
+                  <div class="sm:col-span-7 bg-white rounded-xl border border-slate-200 p-2.5">
+                    <div class="flex items-center justify-between mb-2">
+                      <span class="text-[10px] font-bold uppercase text-slate-500">Warengruppen-Performance</span>
+                      <span class="text-[9px] font-mono text-emerald-600 font-semibold">SLA: 0m 16s min</span>
+                    </div>
+                    <div class="space-y-1.5 text-[11px]">
+                      <div class="flex items-center justify-between py-1 border-b border-slate-100">
+                        <span class="px-1.5 py-0.5 rounded bg-pink-100 text-pink-700 font-bold text-[10px]">Aktionen</span>
+                        <span class="font-mono text-slate-500">56 Bons</span>
+                        <span class="font-mono font-bold text-slate-800">25 % Anteil</span>
+                      </div>
+                      <div class="flex items-center justify-between py-1 border-b border-slate-100">
+                        <span class="px-1.5 py-0.5 rounded bg-slate-800 text-white font-bold text-[10px]">Menüs</span>
+                        <span class="font-mono text-slate-500">118 Bons</span>
+                        <span class="font-mono font-bold text-slate-800">53 % Anteil</span>
+                      </div>
+                      <div class="flex items-center justify-between py-1">
+                        <span class="px-1.5 py-0.5 rounded bg-indigo-100 text-indigo-700 font-bold text-[10px]">Hauptgerichte</span>
+                        <span class="font-mono text-slate-500">9 Bons</span>
+                        <span class="font-mono font-bold text-slate-800">4 % Anteil</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
+            <span>Audit-Trail SLA-Überwachung &amp; Stundentrends</span>
+            <span class="font-mono text-sky-400">Mehrwährungsfähig (EUR / CHF / SGD)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       INTERACTIVE 3-YEAR SAAS SAVINGS CALCULATOR (DE)
+  ====================================================================== -->
+  <section id="calculator" class="py-20 lg:py-28 bg-white border-b border-slate-200/80">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-brand-orange">SCHLUSS MIT SOFTWARE-MIETE</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy mt-2">
+          Berechnen Sie Ihre 3-Jahres-Ersparnis
+        </h2>
+        <p class="mt-3 text-slate-600">
+          Klassische Kassenanbieter verlangen 100–180 € pro Monat und Terminal zuzüglich Zusatzgebühren für Kiosk, QR-Bestellung und KDS. Bei Dalemao beträgt Ihre Kern-Softwarelizenz 0 €.
+        </p>
+      </div>
+
+      <div class="mt-10 rounded-3xl bg-slate-50 border border-slate-200 p-6 sm:p-10 shadow-soft">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <label for="terminal-slider" class="font-display font-bold text-base sm:text-lg text-brand-navy">
+                  Bildschirme gesamt (Kasse + Kiosk + KDS + Signage)
+                </label>
+                <span class="px-3.5 py-1 rounded-xl bg-brand-navy text-white font-mono font-bold text-lg" id="terminal-count-label">
+                  4 Bildschirme
+                </span>
+              </div>
+              <input
+                type="range"
+                id="terminal-slider"
+                min="1"
+                max="25"
+                value="4"
+                oninput="updateSavingsCalculator()"
+                class="w-full h-2.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-brand-orange"
+              />
+              <div class="flex justify-between text-xs font-mono text-slate-400 mt-1.5">
+                <span>1 Imbiss</span>
+                <span>5 Bildschirme</span>
+                <span>15 Bildschirme</span>
+                <span>25 Filial-Screens</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4 pt-2">
+              <div class="p-4 rounded-2xl bg-white border border-slate-200">
+                <div class="text-xs text-slate-500">Übliche POS-SaaS-Kosten</div>
+                <div class="font-mono font-bold text-lg text-slate-400 line-through mt-1" id="competitor-cost">€17.280</div>
+                <div class="text-[11px] text-slate-400 mt-0.5">~120 €/Screen/Monat × 36 Mon.</div>
+              </div>
+              <div class="p-4 rounded-2xl bg-orange-50/70 border border-brand-orange/30">
+                <div class="text-xs font-semibold text-brand-orange">Dalemao Freeware Core</div>
+                <div class="font-mono font-extrabold text-lg text-brand-navy mt-1">€0,00</div>
+                <div class="text-[11px] text-slate-600 mt-0.5">Unbegrenzte lokale &amp; BYOH-Screens</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 rounded-2xl bg-gradient-to-br from-brand-navy to-blue-950 text-white p-6 sm:p-8 text-center shadow-lg">
+            <div class="text-xs font-mono uppercase tracking-wider text-amber-300">Geschätzte 3-Jahres-Ersparnis</div>
+            <div class="font-display font-extrabold text-4xl sm:text-5xl text-white mt-2" id="total-savings">
+              €17.280
+            </div>
+            <p class="mt-3 text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Investieren Sie Ihr Kapital lieber in frische Zutaten, Ihr Team oder Ihren nächsten Standort.
+            </p>
+            <a href="https://www.dalemao.com/web/page/public/sign-up" class="mt-6 block w-full py-3.5 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-semibold text-sm shadow-glow-orange transition-all">
+              Kostenloses Geschäftskonto erstellen — Start in 2 Min. →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       FOOTER (DE)
+  ====================================================================== -->
+  <footer class="bg-slate-50 pt-14 pb-12 text-slate-600">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-slate-200">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-white shadow-sm border border-slate-200 flex items-center justify-center p-1">
+            <svg viewBox="0 0 100 100" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M22 30L25 12L40 24Z" fill="#FF6B00"/>
+              <path d="M74 30L71 12L56 24Z" fill="#FF6B00"/>
+              <path d="M22 44V26H52C68 26 78 36 78 51C78 61 72 69 62 72C68 65 70 57 70 50C70 39 62 33 50 33H30V43C27 42 24 42 22 44Z" fill="#FF6B00"/>
+              <path d="M39 47C40.5 44.5 43.5 44.5 45 47" stroke="#1D4ED8" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M53 47C54.5 44.5 57.5 44.5 59 47" stroke="#1D4ED8" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M21 82V51C21 47 25 45 28 48L48 66L65 50V61L48 77L29 60V82H21Z" fill="#1D4ED8"/>
+              <path d="M35 82H55C73 82 85 70 85 52C85 49 82 47 79 47C76 47 75 49 75 52C75 65 67 74 54 74H35V82Z" fill="#1D4ED8"/>
+            </svg>
+          </div>
+          <div>
+            <div class="font-display font-extrabold text-lg text-brand-navy">DALEMAO</div>
+            <div class="text-xs text-slate-500">Offene Commerce-Technologie für Handel &amp; Gastronomie.</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-6 text-sm font-medium">
+          <a href="#suite" class="hover:text-brand-orange transition-colors">Kasse &amp; SB-Kiosk</a>
+          <a href="#suite" class="hover:text-brand-orange transition-colors">QR-Bestellung &amp; KDS</a>
+          <a href="#scale" class="hover:text-brand-orange transition-colors">KI-Assistent</a>
+          <a href="#scale" class="hover:text-brand-orange transition-colors">Filialzentrale</a>
+          <button onclick="openDownloadModal('source')" class="hover:text-brand-orange transition-colors">GitHub &amp; Self-Hosting</button>
+        </div>
+      </div>
+
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div>© 2026 Dalemao (dalemao.com). Kern-Engine veröffentlicht als Freeware &amp; Open-Source.</div>
+        <div class="font-mono">Entwickelt für Handel &amp; Gastronomie • DACH • Europa • Asien</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       QUICK-START DOWNLOAD / SELF-HOST MODAL (DE)
+  ====================================================================== -->
+  <div id="download-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative animate-[fadeIn_0.2s_ease-out]">
+      <button onclick="closeDownloadModal()" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 font-bold">
+        ✕
+      </button>
+
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-100 text-brand-orange font-mono text-xs font-semibold mb-3">
+        SOFORTSTART • 0 € LIZENZGEBÜHR
+      </div>
+      <h3 class="font-display font-extrabold text-2xl text-brand-navy">Mit Dalemao durchstarten</h3>
+      <p class="text-sm text-slate-600 mt-1">
+        Starten Sie in Sekunden einen automatisch bereitgestellten Cloud-Mandanten oder installieren Sie die App direkt auf Ihrer Android-Hardware.
+      </p>
+
+      <div class="mt-6 space-y-3">
+        <!-- Option 1: Auto-Provisioned Business Account Sign-Up -->
+        <div class="p-4 rounded-2xl border-2 border-brand-orange/40 bg-orange-50/50 transition-all">
+          <div class="flex items-center justify-between gap-3">
+            <div>
+              <div class="font-display font-bold text-sm text-brand-navy">🚀 Sofort-Cloud-Storefront (Empfohlen)</div>
+              <div class="text-xs text-slate-600 mt-0.5">Registrieren, verifizieren &amp; automatisch eigenen Mandanten für Filialen, Menüs &amp; QR-Bestellung erhalten</div>
+            </div>
+            <a href="https://www.dalemao.com/web/page/public/sign-up" class="px-3.5 py-2 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white text-xs font-bold shrink-0 shadow-sm">
+              Kostenlos starten →
+            </a>
+          </div>
+        </div>
+
+        <!-- Option 2: Android Universal APK -->
+        <div class="p-4 rounded-2xl border border-slate-200 hover:border-brand-orange bg-slate-50 transition-all">
+          <div class="flex items-center justify-between gap-3">
+            <div>
+              <div class="font-display font-bold text-sm text-brand-navy">📱 Dalemao Universal Android APK (v2.4.1)</div>
+              <div class="text-xs text-slate-500 mt-0.5">Inklusive POS-, Kiosk-, KDS- &amp; Signage-Modusumschalter (42 MB)</div>
+            </div>
+            <button onclick="triggerSimulatedDownload(this, 'dalemao-universal-v2.4.1.apk')" class="px-3.5 py-2 rounded-xl bg-brand-navy hover:bg-slate-800 text-white text-xs font-bold shrink-0">
+              APK laden
+            </button>
+          </div>
+        </div>
+
+        <!-- Option 3: Self-Host Docker -->
+        <div class="p-4 rounded-2xl border border-slate-200 bg-slate-900 text-white">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-display font-bold text-sm text-sky-300">🐳 Eigener Store-Server (Docker Self-Host)</span>
+            <button onclick="copyDockerCmd(this)" class="px-2.5 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-[11px] font-mono">
+              Befehl kopieren
+            </button>
+          </div>
+          <code class="block font-mono text-xs text-emerald-400 bg-slate-950 p-2.5 rounded-lg overflow-x-auto">
+            docker run -d -p 8080:8080 dalemao/retail-core:latest
+          </code>
+        </div>
+      </div>
+
+      <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+        <span>Enterprise-Onboarding für Filialketten gewünscht?</span>
+        <a href="mailto:hello@dalemao.com" class="font-semibold text-brand-blue hover:underline">hello@dalemao.com →</a>
+      </div>
+    </div>
+  </div>
