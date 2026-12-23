@@ -1,0 +1,108 @@
+version: 2
+app:
+    id: 6af9654310e2e0001dc01619
+    name: web
+    slug: web
+tenant:
+    host: dynamo-dev
+git:
+    remote: 'https://github.com/kokkoon/Dynamo-Web.git'
+    defaultBranch: main
+    syncPath: Pages
+pages:
+    -
+        pageId: 6af9656910e2e0001dc01623
+        pageName: en
+        pathName: /home
+        pathId: 6afa555010e2e0001dc01ad4
+        pageType: html
+        localPath: Pages/-home/en
+        files:
+            - index.html
+            - style.css
+            - script.js
+            - variables.json
+            - actions.json
+            - events.json
+            - test-values.json
+        libraries: []
+    -
+        pageId: 6afa54e810e2e0001dc01ac5
+        pageName: zh
+        pathName: /home
+        pathId: 6afa555010e2e0001dc01ad4
+        pageType: html
+        localPath: Pages/-home/zh
+        files:
+            - index.html
+            - style.css
+            - script.js
+            - variables.json
+            - actions.json
+            - events.json
+            - test-values.json
+        libraries: []
+    -
+        pageId: 6afa573610e2e0001dc01afd
+        pageName: id
+        pathName: /home
+        pathId: 6afa555010e2e0001dc01ad4
+        pageType: html
+        localPath: Pages/-home/id
+        files:
+            - index.html
+            - style.css
+            - script.js
+            - variables.json
+            - actions.json
+            - events.json
+            - test-values.json
+        libraries: []
+    -
+        pageId: 6b12756979f3f6001ed0e60f
+        pageName: de
+        pathName: /home
+        pathId: 6afa555010e2e0001dc01ad4
+        pageType: html
+        localPath: Pages/-home/de
+        files:
+            - index.html
+            - style.css
+            - script.js
+            - variables.json
+            - actions.json
+            - events.json
+            - test-values.json
+        libraries: []
+    -
+        pageId: 6b12aa5079f3f6001ed0e889
+        pageName: ja
+        pathName: /home
+        pathId: 6afa555010e2e0001dc01ad4
+        pageType: html
+        localPath: Pages/-home/ja
+        files:
+            - index.html
+            - style.css
+            - script.js
+            - variables.json
+            - actions.json
+            - events.json
+            - test-values.json
+        libraries: []
+    -
+        pageId: 6b24ac585ad99f001f71d05e
+        pageName: th
+        pathName: /home
+        pathId: 6afa555010e2e0001dc01ad4
+        pageType: html
+        localPath: Pages/-home/th
+        files:
+            - index.html
+            - style.css
+            - script.js
+            - variables.json
+            - actions.json
+            - events.json
+            - test-values.json
+        libraries: []
